@@ -39,5 +39,25 @@ The player interfaces are composed by: the puntuation, number of lives, type of 
 ![ui](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/andro_UI.jpg)
 ## Game over
 
+![credits](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/credits.png)
+
+If you beat the game you will see the credits with the names of developers and the company.
+
+![next stage](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/next%20stage.png)
+
+Once the credits finished, the games shows you a screen that tells you to try next stage, and the game restarts at stage 1, so you can beat the game and increase your puntuation as you want.
+
+![game over](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/GAMEOVER.png)
+
+When you lose in the game and don't put any coin, the game overs.
+
+![name entry](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/putname.png)
+
+After game over, if you have beat any puntuation of the top 10 you have to enter a 3 character username.
+
+![top10](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/TOP10.png)
+
+Finally you will see the top 10 and return to main screen.
+
 
 Back to [home page](https://github.com/include-studio/Andro-Dunos/wiki)
