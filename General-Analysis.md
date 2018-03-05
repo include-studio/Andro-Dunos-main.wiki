@@ -69,4 +69,4 @@ The ship has four basic weapons that can be upgraded by collecting bonuses as yo
 * Cabinet Styles:
   * Upright/Standard
 
-Back to [home page](https://github.com/youis11/Andro-Dunos-by-include-studio/wiki)
+back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
