@@ -109,13 +109,21 @@ We used XXXXXXXXXXX program to extract all the files.
 ## Effects 
 
 Every gun sound(4)
+
 Explosion
+
 starship go back after game over make a sound
+
 power up(differents sounds depens of type of power up?)
+
 puntuation up "B" ball
+
 shot collision with enemy and not destroy them make other sound
+
 special attack charging sound
+
 specials attack sounds
+
 (Coin sound)
 
 
