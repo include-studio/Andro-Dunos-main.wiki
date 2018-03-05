@@ -119,4 +119,4 @@ specials attack sounds
 (Coin sound)
 
 
-back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
+Back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
