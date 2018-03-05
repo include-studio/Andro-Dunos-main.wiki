@@ -31,9 +31,9 @@ If you want more information check out our [web](https://include-studio.github.i
 
 ## Index
 
-* [Art](https://github.com/include-studio/Andro-Dunos/wiki/Art)
-* [Audio](https://github.com/include-studio/Andro-Dunos/wiki/Audio)
-* [Design](https://github.com/include-studio/Andro-Dunos/wiki/Design)
-* [General Analysis](https://github.com/include-studio/Andro-Dunos/wiki/General-Analysis)
-* [References](https://github.com/include-studio/Andro-Dunos/wiki/References)
-* [UI](https://github.com/include-studio/Andro-Dunos/wiki/UI)
+* [Art](https://github.com/include-studio/Andro-Dunos-main/wiki/Art)
+* [Audio](https://github.com/include-studio/Andro-Dunos-main/wiki/Audio)
+* [Design](https://github.com/include-studio/Andro-Dunos-main/wiki/Design)
+* [General Analysis](https://github.com/include-studio/Andro-Dunos-main/wiki/General-Analysis)
+* [References](https://github.com/include-studio/Andro-Dunos-main/wiki/References)
+* [UI](https://github.com/include-studio/Andro-Dunos-main/wiki/UI)
