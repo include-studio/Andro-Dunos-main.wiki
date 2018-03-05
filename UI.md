@@ -60,4 +60,4 @@ After game over, if you have beat any puntuation of the top 10 you have to enter
 Finally you will see the top 10 and return to main screen.
 
 
-back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
+Back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
