@@ -122,7 +122,11 @@ shot collision with enemy and not destroy them make other sound
 
 special attack charging sound
 
-specials attack sounds
+specials attack sound
+
+transition stage to stage
+
+puntuation increase(final of stage)
 
 (Coin sound)
 
