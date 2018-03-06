@@ -52,7 +52,7 @@ This is the sprite of stage 6.
 
 ## Stage 7 - Core
 
-
+After entering the Secret Base, the player is going to arrive to the Core of the enemies. The art is quite the same as the _Mechanized Unit_, but here the difference is that the tubes and the foreground are orange and the background is gray. We think the reason for that is to give the sense of upgrade, if something turns from grey (muted colour) into orange (vivid colour) is new and powerful, not old and powerless.
 
 This is the sprite of stage 7.
 
