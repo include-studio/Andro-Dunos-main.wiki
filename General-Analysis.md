@@ -5,7 +5,7 @@ The ship has four basic weapons that can be upgraded by collecting bonuses as yo
 
 "On one hand, this game has a deep and engaging weapons system that is far superior to those implemented in many shooters that are far more familiar to the general populace. On the other hand, that weapon system is somewhat wasted, as it is used in an unoriginal game with bland graphics (by the standards of the Neo-Geo) and poor music. A game which derives much of its difficulty from assaulting you with as many enemies and bullets as the system can seemingly fit on the screen at once. A game that seems to be a pale imitation of genre classics like Gradius or R-Type".- _Review by Overdrive_
 
-Last Resort did not even have time to cool another horizontal shoot 'em up already, less than three months after the SNK hit. This time, Visco sticks to it. The company is not very famous in 1992 and apart from Drift Out and some mahjong games, not much to report about it. Andro Dunos arrives on Neo · Geo MVS on June 15th and then on July 17th on console. Last Resort was born in a context of fairly difficult competition and was very well illustrated. He will have to make a place alongside the Gradius, Thunder Cross II, Zero Wing, Salamander and especially ... Last Resort, also released on Neo · Geo.
+Visco, in less than three months after Last Resort's release, releases Andro Dunos on Neo · Geo MVS on June 15th and then on July 17th on console. The company is not very famous so he will have to make a hard place in the market alongside the Gradius, Thunder Cross II, Zero Wing, Salamander and especially ... Last Resort, also released on Neo · Geo.
 
 ## Technical profile
 
