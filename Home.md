@@ -8,11 +8,11 @@
 
 ## Game description
 
-Andro Dunos is an arcade game of the horizontal scrolling shoot ‘em up genre released by Visco in 1992 for the Neo-Geo plate. The player controls a futuristic combat spaceship, with different configurations of weapons that can switch, that shoots at enemies, collects power-ups, and defeats bosses in order to advance on the game.
+Andro Dunos is an arcade game of the horizontal scrolling shoot ‘em up genre released by Visco in 1992 for Neo-Geo.
 
-Our little game features eight long and hard stages to clear, guarded by pretty tough and massive Bosses. 
+The game consists of eight long and difficult stages to clear from enemies and bosses.
 
-The newly developed fighter is equipped with multiple armament configurations that can be powered up 4 times. Three-way and lasers are included in this arsenal and is enough to blow the enemies into moon dust!
+The spaceship have four different types of weapon, and guess what... it has a different ultimate attack for every weapon that will blow the enemies into moon dust!
 
 ## Members
 
