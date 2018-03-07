@@ -1,7 +1,5 @@
 Home
 * https://es.wikipedia.org/wiki/Andro_Dunos
-* https://www.neogeokult.com/neo-geo-reviews-us/andro-dunos-us/
-* https://gamefaqs.gamespot.com/neo/587030-andro-dunos
 
 General Analysis
 * https://www.arcade-museum.com/game_detail.php?game_id=6886
