@@ -17,17 +17,6 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
                         O =-=-=-=-=-=-=-=-=-=- O
                         |  Level 1 - The Moon  |
                         O =-=-=-=-=-=-=-=-=-=- O
-
-Next you'll encounter a swarm of jetfighters, ships coming from behind,
-a pod that deploys enemy ships and thrusters. Destroy the swirling jets and a
-crablike tank below and now you got ships that look like hummingbirds. Get
-through them and brave through sharkships that shoot missiles as well as some
-kamikaze ships. 
-One more wave a ships then you start moving down and to the right again.
-Watch for sandworms, saucers, and turrets in this area. You have a tough enemy
-to face here as it sends out ships from its rear and shoots laser. 
-
-------
 Boss Fight: Revolving Circle
 Difficulty: 1
 
@@ -42,14 +31,6 @@ a few more times than usual before disassembling. Keep it up and you win.
                         O =-=-=-=-=-=-=-=-=-=-=-=-=-= O
                         |  Level 2 - Mechanized Unit  |
                         O =-=-=-=-=-=-=-=-=-=-=-=-=-= O
-
-
-Shoot everything that moves and watch for kamakazies and enemies that shoot
-bullets at you. You'll eventually come across sections of the floors and the
-ceilings that rise from the ground. Laser beam emitters because you ship can be destroyed by the beam if the
-enemy is not destroyed as you can't avoid it otherwise.
-
-You are now under fire from the side (turrets) and the top and bottom (mini-cannons). 
 
 ------
 Midboss Fight: Rolling Gunner
@@ -72,14 +53,6 @@ ceilings which the boss won't try to shoot through.
                         |  Level 3 - Alien  |
                         O =-=-=-=-=-=-=-=-= O
 
-Shoot the alien eggs as they come at you. You got some kamikaze aliens here as well,
-escpially the ones that look like roaches that come from behind too. You also
-gotta deal with caterpillars, shrimp, and are those sperm shooting at you?
-Now you gotta fend off endless swarms of kamikaze bugs everywhere. Then once
-you reach empty space, kill the bugs that are shooting forceballs at you. More
-sperm and kamikazies, and multiheads to shoot followed by what looks like
-air swimmers before the next boss arrives.
-
 ------
 Boss Fight: Triple Tounge
 Difficulty: 4
@@ -98,9 +71,6 @@ its now a cruel fight as you have to avoid the tounges and pellets.
                         |  Level 4 - Cavern  |
                         O =-=-=-=-=-=-=-=-=- O
 
-Go on about your business till you reach a huge enemy ship that shoots lasers from the top and bottom then a 3-way spray
-when it opens up. 
-
 ------
 Boss Fight: Flamethrower Tank
 Difficulty: 2/5
@@ -113,10 +83,6 @@ It lobs swarms of lasers blasts on you and they are very hard to avoid.
                         O =-=-=-=-=-=-=-=-=-=-= O
                         |  Level 5 - Meteorite  |
                         O =-=-=-=-=-=-=-=-=-=-= O
-
-Aside from the usual, you got a ton of meteorites to maneuver through. A new
-enemy appears here and it appears inside of an asteroid and starts shooting
-heavily at you. 
 
 ------
 Boss Fight: Meteor Mothership
@@ -131,10 +97,6 @@ exposes its core as well as fire rockets.
                         O =-=-=-=-=-=-=-=-=-=-=-= O
                         |  Level 6 - Secret Base  |
                         O =-=-=-=-=-=-=-=-=-=-=-= O
-Aint nothing changed here except for a couple extra enemies with one being
-a set of rotating spikes, another being an invincible pincher that tries to
-grab you and turrets hiding under rocks. A swarm of kamikazes later and you
-fight a big enemy ship using the rock as cover. 
 
 ------
 Boss Fight: Floating City
@@ -155,7 +117,6 @@ it sends heat seeking beams and sprays bullets from the top.
                         O =-=-=-=-=-=-=-=- O
 
 
-
 ------
 Boss Fight: Core
 Difficulty: 1
@@ -169,6 +130,11 @@ All there is left to do is escape this place. Once out, you face the last boss
 of the game finally.
 
 ------
+
+                        O =-=-=-=-=-=-=-=- O
+                        |  Level 7 - Core  |
+                        O =-=-=-=-=-=-=-=- O
+
 Last Boss Fight: Brain Ship
 Difficulty: 7
 
@@ -178,15 +144,6 @@ only the brain remains. Avoid the mini
 brains and it dies easily if you avoid its charges.
 
 ------
-
-Pat yourself on the back if you beat the game. 
-
-o---------------------o
-       EPILOGUE
-o---------------------o
-
-Credits roll then it says please try the next stage. All it does is repeat
-itself so forget it.
 
 ## Gameplay
 
