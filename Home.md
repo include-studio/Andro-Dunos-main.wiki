@@ -1,10 +1,10 @@
 ## include studio
 
-![logo](https://github.com/youis11/Andro-Dunos-by-include-studio/blob/master/P1/Wiki%20images/logo%20include%20studio.jpg)
+![logo](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/logo%20include%20studio.jpg)
 
 ##  Andro Dunos
 
-![Andro Dunos](https://github.com/youis11/Andro-Dunos-by-include-studio/blob/master/P1/Wiki%20images/Andro%20Dunos.jpg?raw=true)
+![Andro Dunos](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Andro%20Dunos.jpg)
 
 ## Game description
 
@@ -24,7 +24,7 @@ The newly developed fighter is equipped with multiple armament configurations th
 ## Information
 
 Do you want to see how are we doing?
-* [Github repository](https://github.com/youis11/Andro-Dunos-by-include-studio)
+* [Github repository](https://github.com/include-studio/Andro-Dunos-main)
 * [Public Trello](https://trello.com/b/NT6Epw6B/projecte-i)
 
 If you want more information check out our [web](https://include-studio.github.io/Andro-Dunos/).
