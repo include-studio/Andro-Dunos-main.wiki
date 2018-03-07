@@ -34,13 +34,13 @@ We used XXXXXXXXXXX program to extract all the files.
 
 ![stage2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage2.png)
 
-[semiboss stage 2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/11_Stage_4_-Caven-.ogg)
+[ministage 2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/11_Stage_4_-Caven-.ogg)
 
-![semibossstage2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/boss2.png)
+![minibossstage2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/miniboss2.png)
 
 [boss 2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/08_Boss_2_Stage_2_4_.ogg)
 
-(foto)
+![boss2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/boss2.png)
 
 [stage 3](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/09_Stage_3_-Alien-.ogg)
 
@@ -80,11 +80,11 @@ We used XXXXXXXXXXX program to extract all the files.
 
 [boss 7](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/15_Boss_4_Stage_7_.ogg)
 
-(foto)
+![boss7](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/boss7.png)
 
 [escape](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/16_Escape.ogg)
 
-(foto)
+![escape](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/escape.png)
 
 [boss 8](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/15_Boss_4_Stage_7_.ogg)
 
@@ -92,7 +92,7 @@ We used XXXXXXXXXXX program to extract all the files.
 
 [stage clear](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/06_Stage_Clear.ogg)
 
-(foto)
+![stageclear](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage_clear.png)
 
 [credits](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/17_Credits.ogg)
 
