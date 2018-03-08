@@ -34,8 +34,8 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/15.%20Green%20cool%20ship) | Green cool ship| Slow and easy killable green spaceships| 100 p | 1 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/15.%20Green%20cool%20ship) | Tiny Turret| Just an orange tiny turret | 200 p | 2 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/16.%20Tiny%20Turret) | Turret| A turret that has a destroyed image| 800 p | 10 | - | 1 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/18.%20Serpent%20shooting%20ship) | Serpent shooting ship| Like a serpent ship but this one shoots | 200 p | 1 | - | 1 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/25.%20Boss) | Orange-white ship| A pretty cool ship that doesn't shot | 200 p | 1 | - | 1 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/17.%20Turret) | Serpent shooting ship| Like a serpent ship but this one shoots | 200 p | 1 | - | 1 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/19.%20Orange-white%20ship) | Orange-white ship| A pretty cool ship that doesn't shot | 200 p | 1 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/20.%20Tiny%20blue%20ship) | Tiny blue ship| Little spaceships that move pretty fast | 150 p | 1 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/21.%20Miniboss)| Miniboss| A tough fighter sorrounded by mini spaceships| 2000 p (ship) 100 p (miniship) | Unknown (the ship disapears before you can kill it, you must use power ups) - 2 (miniship)  | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/22.%20Big%20cannon%20ship) | Big cannon ship| A ship that has a big cannon which shoots random bullets | 1200 p | 5 | - | 1 |
