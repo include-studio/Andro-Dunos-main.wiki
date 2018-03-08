@@ -17,39 +17,47 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  SCORE  |  HIT POINTS (normal gun 1) |  ITEM  |  STAGES WHERE IT IS FOUND
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/1.%20Waving%20ships) | Waving ships| Innofensive spaceships moving like waves and rotating | 100 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/2.%20Item%20ship) | Item ship| Innofensive spaceship with a loop movement that has an item | 100 p | 1 | 1 random power | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/3.%20Fast%20ship) | Fast ship| Innofensive spaceships which go very fast | 150 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/4.%20Green%20mini%20ship) | Green mini ship| Innofensive spaceships which go very fast and go forward and backwards| 150 p | 1 | - | 1,2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/1.%20Waving%20ships)| Waving ships| Innofensive spaceships moving like waves and rotating | 100 p | 1 | - | 1,2,4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/2.%20Item%20ship) | Item ship| Innofensive spaceship with a loop movement that has an item | 100 p | 1 | 1 random power | 1,2,4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/3.%20Fast%20ship) | Fast ship| Innofensive spaceships which go very fast | 150 p | 1 | - | 1,2,4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/4.%20Green%20mini%20ship) | Green mini ship| Innofensive spaceships which go very fast and go forward and backwards| 150 p | 1 | - | 1,2,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/5.%20Enemy%20vending%20machine) | Enemy vending machine| Innofensive strucrure which delivers mini green and tiny red ships| 600 p | 5 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/6.Tiny%20struct) | Tiny struct| Innofensive little structure| 400 p | 3 | - | 1 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/6.Tiny%20struct) | Tiny struct| Innofensive little structure| 400 p | 3 | - | 1,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/7.%20Red-white%20ship)| Red-white ship| Innofensive spaceships which go in group from behind | 200 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/8.%20Tiny%20red%20ship) | Tiny red ship| Innofensive little spaceships which go in group looping | 100 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/9.%20Mini-miniboss) | Mini-miniboss| Big spaceships that resist a little bit and shoot | 150 p | 1 | - | 1,2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/8.%20Tiny%20red%20ship) | Tiny red ship| Innofensive little spaceships which go in group looping | 100 p | 1 | - | 1,2,4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/9.%20Mini-miniboss) | Mini-miniboss| Big spaceships that resist a little bit and shoot | 150 p | 1 | - | 1,2,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/10.%20Tripple-cannon)| Tripple-cannon| Little turret that resists a little bit and shoots 3 bullets | 400 p | 3 | - | 1,2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/11.%20Rocketlauncher%20ship) | Rocketlauncher ship| Spaceships which deliver a deathly rocket | 300 p (ship) 200 p (rocket) | 2(ship) 1 (rocket) | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/12.%20Long%20ship) | Long ship| Long innofensive spacheships with a turbo | 200 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/13.%20Serpent%20ship) | Serpent ship| Lots of spaceships following each others moving like snakes | 200 p | 1 | - | 1 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/12.%20Long%20ship) | Long ship| Long innofensive spacheships with a turbo | 200 p | 1 | - | 1,2,4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/13.%20Serpent%20ship)| Serpent ship| Lots of spaceships following each others moving like snakes | 200 p | 1 | - | 1,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/14.%20Worms) | Worms| Unkillable worms coming from underground shooting three bullets| 500 p | 10  | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/15.%20Green%20cool%20ship) | Green cool ship| Slow and easy killable green spaceships| 100 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/16.%20Tiny%20Turret) | Tiny Turret| Just an orange tiny turret | 200 p | 2 | - | 1,2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/16.%20Tiny%20Turret)| Tiny Turret| Just an orange tiny turret | 200 p | 2 | - | 1,2,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/17.%20Turret) | Turret| A turret that has a destroyed image| 800 p | 10 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/13.%20Serpent%20ship) | Serpent shooting ship| Like a serpent ship but this one shoots | 200 p | 1 | - | 1 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/19.%20Orange-white%20ship) | Orange-white ship| A pretty cool ship that doesn't shot | 200 p | 1 | - | 1,2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/20.%20Tiny%20blue%20ship) | Tiny blue ship| Little spaceships that move pretty fast | 150 p | 1 | - | 1 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/13.%20Serpent%20ship)| Serpent shooting ship| Like a serpent ship but this one shoots | 200 p | 1 | - | 1 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/19.%20Orange-white%20ship) | Orange-white ship| A pretty cool ship that doesn't shot | 200 p | 1 | - | 1,2,4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/20.%20Tiny%20blue%20ship) | Tiny blue ship| Little spaceships that move pretty fast | 150 p | 1 | - | 1,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/21.%20Miniboss)| Miniboss| A tough fighter sorrounded by mini spaceships| 2000 p (ship) 100 p (miniship) | Unknown (the ship disapears before you can kill it, you must use power ups) - 2 (miniship)  | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/22.%20Big%20cannon%20ship) | Big cannon ship| A ship that has a big cannon which shoots random bullets | 1200 p | 5 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/23.%20Telescope) | Telescope| A long structure that shoots you | 300 p | 3 | - | 1,2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/24.%20Robot%20ship) | Robot ship| A long structure that shoots you in four different ways| 250 p | 5 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/25.%20Boss) | Boss| A robust structure that shoots you in a spiral| 20000 p | 50 aprox. | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Gate%20ship.png) | Gate ship| Spaceship which comes from a gate | 400 p | 1 | - | 2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Big%20struct.png) | Big struct| Giant struct hard to kill | 500 p | 2 | - | 2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Big%20struct.png)| Big struct| Giant struct hard to kill | 500 p | 2 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Mobile%20turret.png) | Mobile turret| Little turrets which moves horitally | 250 p | 5 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Kamehameha%20generator.png) | Kamehameha generator| It generates a big light cannon vertally | 350 p | 7 | - | 2 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Elevator%20turret.png) | Elevator turret | It's a trap in the elevator | 0 p | 1 | - | 2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Elevator%20turret.png) | Elevator turret | It's a trap in the elevator| 0 p | 1 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Double%20big%20struct.png) | Double big struct | Hard to kill, mini boss of the level 2 | 15000 p | 80 aprox. | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Bomb%20dispensator.png) | Bomb dispensator | Dangerous bombs deploys, easy to kill | 200 p | 2 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Boss%202.png) | Boss 2 | Easy boss with closing doors and two awesome cannons | 40000 p | 60 aprox. | - | 2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/column.png) | Column | It's a green stalagnate, destroy it if you want to pass| 0 p | 15  | - | 4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/triple-cannon%20ship.png) | Triple-cannon ship| A red two-cannon ship that turns into a three-cannon ship | 600 p | 6  | - | 4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Big%20ship.png) | Big ship| A green tanky ship  | 0 p | 30  | - | 4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Fish%20ships.png)| Fish ships| A little ship that comes out of water like a fish | 100 p | 1  | - | 4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Upgraded%20turret.png)| Upgraded turret | An actual turret which looks more powerfull and newer | 800 p | 6 | - | 4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Ruler%20ship.png)| Ruler ship | A spaceship that opens up its wings straight vertically and shoots a burst| 800 p | 13 | - | 4 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Boss%204.png)| Boss 4 | A tank that shoots fire and then laser blasts| 40000 p | 120 | - | 4 |
+
 
 
                         O =-=-=-=-=-=-=-=-=-=- O
