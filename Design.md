@@ -16,7 +16,7 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 ### Enemies: 
 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  SCORE  |  HIT POINTS (normal gun) |  ITEM  |  STAGES WHERE IT IS FOUND
-| :----------: | :----------: | :----------: | :----------: | :----------: | :----------: | :----------: |
+| :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/1.%20Waving%20ships) | Waving ships| Innofensive spaceships moving like waves and rotating | 100 p | 1 | - | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/2.%20Item%20ship) | Item ship| Innofensive spaceship with a loop movement that has an item | 100 p | 1 | 1 random power | 1 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/3.%20Fast%20ship) | Fast ship| Innofensive spaceships which go very fast | 150 p | 1 | - | 1 |
