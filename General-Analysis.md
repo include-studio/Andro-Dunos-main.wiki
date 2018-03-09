@@ -63,4 +63,11 @@ Andro Dunos (or ン デ デ ノ ノ ス in japanese) was developed by Visco and 
 * Cabinet Styles:
   * Upright/Standard
 
+### Development Team
+Producer: Tetsuo Akyiama
+Director: Don Gabacho
+Assistant Director:Keisuke Usami
+Programmer: R.Mutoh (Danna City)
+Character design: Yuji Masuda, Tel.Y Yasushi
+
 Back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
