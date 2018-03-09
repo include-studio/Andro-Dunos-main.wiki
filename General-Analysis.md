@@ -8,12 +8,15 @@ The ship has four basic weapons that can be upgraded by collecting bonuses as yo
 Visco, in less than three months after Last Resort's release, releases Andro Dunos on Neo · Geo MVS on June 15th and then on July 17th on console. The company is not very famous so he will have to make a hard place in the market alongside the Gradius, Thunder Cross II, Zero Wing, Salamander and especially ... Last Resort, also released on Neo · Geo.
 
 * **Gradius III (1985) gameplay**
+
 ![Gradius III (1985) gameplay](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Gradius%20III%20gameplay.png)
 
 * **Salamander (1986) gameplay**
+
 ![**Salamander (1986) gameplay**](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Salamander%20gameplay.jpg)
 
-* **Last Resort (1992) gameoplay**
+* **Last Resort (1992) gameplay**
+
 ![Last Resort (1992) gameplay](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Last%20Resort%20gameplay.png)
 
 ## Technical profile
