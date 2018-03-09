@@ -1,7 +1,6 @@
-In this part can be founded all music, voices and effects that videogame uses.
-We used XXXXXXXXXXX program to extract all the files.
+In this page you will find all audio files (music and fx) and a image in order to know where it is played.
 
-[links a github donde se puedan descargar los archivos]
+You can find all audio files in the [audio folder](https://github.com/include-studio/Andro-Dunos-main/tree/master/Assets/Audio) of the repository.
 
 ## Music
 * List of songs
