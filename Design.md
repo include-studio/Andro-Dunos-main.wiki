@@ -48,6 +48,7 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Kamehameha%20generator.png) | Kamehameha generator| It generates a big light cannon vertally | 350 p | 7 | - | 2,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Elevator%20turret.png) | Elevator turret | It's a trap in the elevator| 0 p | 1 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Double%20big%20struct.png) | Double big struct | Hard to kill, mini boss of the level 2 | 15000 p | 80 aprox. | - | 2 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Falling%20struct.png) | Falling struct | A massive structure that falls down | 0 p | Immune | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Bomb%20dispensator.png) | Bomb dispensator | Dangerous bombs deploys, easy to kill | 200 p | 2 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Boss%202.png) | Boss 2 | Easy boss with closing doors and two awesome cannons | 40000 p | 60 aprox. | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/column.png) | Column | It's a green stalagnate, destroy it if you want to pass| 0 p | 15  | - | 4 |
@@ -70,8 +71,9 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%206/Middle%20ship.png)| Middle ship| A normal ship from the secret base| l000 | 7 | - | 6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%206/Insect%20ship.png)| Insect ship| Fast and choreographed. Well, and it looks like an insect | 200 | 5 | - | 6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%206/Boss%206.png)| Boss 6| An enormus floating city | 70000 | 150 aprox. | - | 6 |
-
-
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%208/Closing%20barrier.png)| Closing barrier| A vertical barrier that opens and closes, the player has to pass through it | 0 p | Immune | - | 8 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%208/little%20falling%20struct.png)| Little falling struct| As it says, it's two little pieces of structure that falls down| 0 p| Immune | - | 6 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%208/Final%20boss.png)| Final boos| The final enemy and the final boss. A enormous mecha with a brain and big powerful laser weapons| 200000 | 210 aprox. | - | 8 |
 
 
                         O =-=-=-=-=-=-=-=-=-=- O
