@@ -60,8 +60,7 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Boomerang.png)| Shuriken | It's as deathly as a ninja shuriken| 50 p | 1 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Cool%20ship.png)| Cool ship| Good looking green and orange ship, it's fast and shoots long lasers | 100 p | 2 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Yellow%20cool%20ship.png)| Yellow cool ship| Good looking yellow and white ship, it's fast but weak | 200 p | 1 | - | 5,6 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Real%20big%20green%20ship.png)| Real big green ship| 
-This ship is very large but the real damage is in the small ships that accompany it | 2000 p | 50 | - | 5,6 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Real%20big%20green%20ship.png)| Real big green ship| This ship is very large but the real damage is in the small ships that accompany it | 2000 p | 50 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%206/Big%20Hidden%20Turret.png)| Big hidden turret | A turrets that tries to hide behind the rocks| 500 p | 8 | - | 6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%206/Spikes.png)| Spikes | A line of spikes, try not to touch them| 0 p | Immune | - | 6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%206/Egg%20ship.png)| Egg ship| A spaceship like an egg that opens up| 150 p | 8 | - | 6 |
