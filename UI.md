@@ -1,4 +1,4 @@
-You can find UI sprites in the [sprites folder](https://github.com/include-studio/Andro-Dunos/tree/master/P1/Sprites) of the repository.
+You can find UI sprites in the [sprites folder](https://github.com/include-studio/Andro-Dunos-main/tree/master/Assets/Sprites) of the repository.
 
 ## Start
 When you start the game, it shows NEO·GEO logo.
