@@ -3,8 +3,6 @@ In this page you will find all audio files (music and fx) and a image in order t
 You can find all audio files in the [audio folder](https://github.com/include-studio/Andro-Dunos-main/tree/master/Assets/Audio) of the repository.
 
 ## Music
-* List of songs
-
 [NEO·GEO](https://github.com/youis11/Andro-Dunos-by-include-studio/blob/master/P1/Audio/01_Neo_Geo_Logo.ogg)
 
 ![neogeo](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/NEOGEOlogo.png)
@@ -33,7 +31,7 @@ You can find all audio files in the [audio folder](https://github.com/include-st
 
 ![stage2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage2.png)
 
-[ministage 2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/11_Stage_4_-Caven-.ogg)
+[miniboss 2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Audio/11_Stage_4_-Caven-.ogg)
 
 ![minibossstage2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/miniboss2.png)
 
