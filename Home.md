@@ -12,7 +12,7 @@ Andro Dunos is an arcade game of the horizontal scrolling shoot ‘em up genre r
 
 The game consists of eight long and difficult stages to clear from enemies and bosses.
 
-The spaceship have four different types of weapon, and guess what... it has a different ultimate attack for every weapon that will blow the enemies into moon dust!
+The spaceship have four different types of weapon. Also it has a different ultimate attack for every weapon that will turn the enemies into moon dust.
 
 ## Members
 
