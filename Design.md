@@ -110,68 +110,6 @@ photo | Boss 5 | | 40 000 p | 110 | 5
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%208/little%20falling%20struct.png)| Little falling struct| As it says, it's two little pieces of structure that falls down| 0 p| Immune | - | 6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%208/Final%20boss.png)| Final boos| The final enemy and the final boss. A enormous mecha with a brain and big powerful laser weapons| 200000 | 210 aprox. | - | 8 |
 
-
-                        O =-=-=-=-=-=-=-=-=-=- O
-                        |  Level 1 - The Moon  |
-                        O =-=-=-=-=-=-=-=-=-=- O
-
-Boss Fight: Revolving Circle
-Difficulty: 1
-
-                        O =-=-=-=-=-=-=-=-=-=-=-=-=-= O
-                        |  Level 2 - Mechanized Unit  |
-                        O =-=-=-=-=-=-=-=-=-=-=-=-=-= O
-
-Midboss Fight: Rolling Gunner
-Difficulty: 5
-
-Boss Fight: Gatling Gunship
-Difficulty: 1
-
-                        O =-=-=-=-=-=-=-=-= O
-                        |  Level 3 - Alien  |
-                        O =-=-=-=-=-=-=-=-= O
-
-Boss Fight: Triple Tounge
-Difficulty: 4
-
-                        O =-=-=-=-=-=-=-=-=- O
-                        |  Level 4 - Cavern  |
-                        O =-=-=-=-=-=-=-=-=- O
-
-Boss Fight: Flamethrower Tank
-Difficulty: 2/5
-
-                        O =-=-=-=-=-=-=-=-=-=-= O
-                        |  Level 5 - Meteorite  |
-                        O =-=-=-=-=-=-=-=-=-=-= O
-
-Boss Fight: Meteor Mothership
-Difficulty: 4
-
-                        O =-=-=-=-=-=-=-=-=-=-=-= O
-                        |  Level 6 - Secret Base  |
-                        O =-=-=-=-=-=-=-=-=-=-=-= O
-
-Boss Fight: Floating City
-Difficulty: 8
-
-                        O =-=-=-=-=-=-=-=- O
-                        |  Level 7 - Core  |
-                        O =-=-=-=-=-=-=-=- O
-
-Boss Fight: Core
-Difficulty: 1
-
-                        O =-=-=-=-=-=-=-=-=-=-=-= O
-                        |  Level 8 - Final Boss   |
-                        O =-=-=-=-=-=-=-=-=-=-=-= O
-
-Last Boss Fight: Brain Ship
-Difficulty: 7
-
-------
-
 ## Gameplay
 
 Andro Dunos contains a few number of basic mechanics. The player can use the joystick control to move the ship freely around the screen. Also can shoot and change the weapon according as the environment. 
