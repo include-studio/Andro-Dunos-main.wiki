@@ -51,6 +51,11 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Falling%20struct.png) | Falling struct | A massive structure that falls down | 0 p | Immune | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Bomb%20dispensator.png) | Bomb dispensator | Dangerous bombs deploys, easy to kill | 200 p | 2 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Boss%202.png) | Boss 2 | Easy boss with closing doors and two awesome cannons | 40000 p | 60 aprox. | - | 2 |
+ photo | Egg | Inoffensive eggs that moves in waves as group | 100 p | 1 | 3 |
+ photo | Alien ship | Inoffensive, moves forward | 250 p | 4 | 3 |
+ photo | Alien worm | Launches three shots in arc | 500 p | 4 | 3 |
+ photo | Alien Scolopendra | Moves forward like a misile | 200 p | 4 | 3 |
+
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/column.png) | Column | It's a green stalagnate, destroy it if you want to pass| 0 p | 15  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/triple-cannon%20ship.png) | Triple-cannon ship| A red two-cannon ship that turns into a three-cannon ship | 600 p | 6  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Big%20ship.png) | Big ship| A green tanky ship  | 0 p | 30  | - | 4 |
