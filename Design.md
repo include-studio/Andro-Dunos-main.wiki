@@ -6,8 +6,8 @@ As we will see, all this is just to justify a simultaneous 2-players mode and ce
 
 At that, there is no proper intro. A small 2-player mode demo alternates with a title screen and a highscore list before start playing.
 
-![Narrative 1](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/Narrative%20structure2.png)
-![Narrative 2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/Narrative%20structure1.png)
+![Narrative 1](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Narrative%20structure2.png)
+![Narrative 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Narrative%20structure1.png)
 
 ## Analysis of each level
 
