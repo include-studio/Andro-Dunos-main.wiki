@@ -5,7 +5,7 @@ When you start the game, it shows NEO·GEO logo.
 
 ![neogeo](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/NEOGEOlogo.png)
 
-Before that, it shows VISCO GAMES logo, and appears a credit count that will stay there during all play.
+After that, you see VISCO GAMES logo, and appears a credit count that will stay there during all play.
 
 ![ViscoGames](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/VISCOGAMESlogo.png)
 
