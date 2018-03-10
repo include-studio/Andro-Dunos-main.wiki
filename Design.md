@@ -55,6 +55,17 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
  photo | Alien ship | Inoffensive, moves forward | 250 p | 4 | 3 |
  photo | Alien worm | Launches three shots in arc | 500 p | 4 | 3 |
  photo | Alien Scolopendra | Moves forward like a misile | 200 p | 4 | 3 |
+ photo | Adipose tissue | Inoffensive moves up and down slowly | 200 p | 1 | 3 |
+ photo | Alien tadpole | Moves forward and launches a ball | 150 | 1 | 3 |
+ photo | Alien centipede | moves in waves forward and back | unkown |  Unkillable?? | 3 |
+ photo | Alien C | Inoffensive, moves in waves | 250 p | 3 | 3 |
+ photo | Bee | Moves in little waves and extends his tongue to ships position | 200 p | 3 | 3 |
+ photo | Alien cockroach | Inoffensive, moves in diagonal | 200 p | 3 | 3 |
+ photo | Alien 2 | Moves forward and makes a semicircle, launches two rows of three shots in arc | 150 p | 2 | 3 |
+ photo | Alien fly | Inoffensive moves in circles | 200 p | 1 | 3 |
+ photo | Alien balloon | Inoffensive, moves forward  | 300 p | 3 | 3 |
+ photo | Alien chrysalis | Inoffensive, diagonal movement | 200 p | 3 | 3 |
+
 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/column.png) | Column | It's a green stalagnate, destroy it if you want to pass| 0 p | 15  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/triple-cannon%20ship.png) | Triple-cannon ship| A red two-cannon ship that turns into a three-cannon ship | 600 p | 6  | - | 4 |
