@@ -19,7 +19,7 @@ You can find all audio files in the [audio folder](https://github.com/include-st
 
 ![animation](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/startgame_animation.png)
 
-[Stage 1 (has to be reupload)](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/04_Stage_1 -The Moon-Loop.ogg)
+[Stage 1](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/04_Stage_1 -The Moon-Loop.ogg)
 
 ![stage 1](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/ingame_example.png)
 
