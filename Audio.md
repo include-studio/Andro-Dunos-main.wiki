@@ -19,71 +19,71 @@ You can find all audio files in the [audio folder](https://github.com/include-st
 
 ![animation](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/startgame_animation.png)
 
-[Stage 1 (has to be reupload)](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/04_Stage_1_-The_Moon-.ogg)
+[Stage 1 (has to be reupload)](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/04_Stage_1 -The Moon-Loop.ogg)
 
 ![stage 1](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/ingame_example.png)
 
-[boss1](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/05_Boss_1_Stage_1_5_.ogg)
+[boss1](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/05_Boss_1_(Stage 1, 5)-Loop.ogg)
 
 ![boss1](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/Boss1.png)
 
-[stage 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/07_Stage_2_-Mechanized_Unit-.ogg)
+[stage 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/07_Stage_2-Mechanized-Unit-Intro.ogg)
 
 ![stage2](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage2.png)
 
-[miniboss 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/11_Stage_4_-Caven-.ogg)
+[miniboss 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/11_Stage_4 -Caven-Loop.ogg)
 
 ![minibossstage2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/miniboss2.png)
 
-[boss 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/08_Boss_2_Stage_2_4_.ogg)
+[boss 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/08_Boss_2_(Stage 2, 4)-Loop.ogg)
 
 ![boss2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/boss2.png)
 
-[stage 3](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/09_Stage_3_-Alien-.ogg)
+[stage 3](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/09_Stage_3-Alien-Intro.ogg)
 
 ![stage3](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage3.png)
 
-[boss 3](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/10_Boss_3_Stage_3_6_.ogg)
+[boss 3](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/10_Boss_3_(Stage 3, 6)-Loop.ogg)
 
 ![boss3](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/boss3.png)
 
-[stage 4](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/11_Stage_4_-Caven-.ogg)
+[stage 4](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/11_Stage_4 -Caven-Loop.ogg)
 
 ![stage4](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage4.png)
 
-[boss 4](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/08_Boss_2_Stage_2_4_.ogg)
+[boss 4](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/08_Boss_2_(Stage 2, 4)-Loop.ogg)
 
 ![boss4](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/boss4.png)
 
-[stage 5](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/12_Stage_5_-Meteorite-.ogg)
+[stage 5](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/12_Stage_5-Meteorite-Loop.ogg)
 
 ![stage5](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage5.png)
 
-[boss 5](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/05_Boss_1_Stage_1_5_.ogg)
+[boss 5](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/05_Boss_1_(Stage 1, 5)-Loop.ogg)
 
 ![boss5](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/boss5.png)
 
-[stage 6](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/13_Stage_6_-Secret_Base-.ogg)
+[stage 6](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/13_Stage_6-Secret-Base-Loop.ogg)
 
 ![stage6](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage6.png)
 
-[boss 6](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/10_Boss_3_Stage_3_6_.ogg)
+[boss 6](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/10_Boss_3_(Stage 3, 6)-Loop.ogg)
 
 ![boss6](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/boss6.png)
 
-[stage 7](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/14_Stage_7_-Core-.ogg)
+[stage 7](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/14_Stage_7-Core-Loop.ogg)
 
 ![stage7](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/stage7.png)
 
-[boss 7](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/15_Boss_4_Stage_7_.ogg)
+[boss 7](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/15_Boss_4_(Stage_7)-Loop.ogg)
 
 ![boss7](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/boss7.png)
 
-[escape](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/16_Escape.ogg)
+[escape](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/16_Escape-Loop.ogg)
 
 ![escape](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/escape.png)
 
-[boss 8](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/15_Boss_4_Stage_7_.ogg)
+[boss 8](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/15_Boss_4_(Stage_7)-Loop.ogg)
 
 ![boss8 1](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/boss8.1.png)
 
@@ -99,7 +99,7 @@ You can find all audio files in the [audio folder](https://github.com/include-st
 
 ![GAME OVER](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/GAMEOVER.png)
 
-[Name Entry](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/19_Name_Entry.ogg)
+[Name Entry](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/19_Name-Entry-Loop.ogg)
 
 ![name entry](https://github.com/include-studio/Andro-Dunos/blob/9b85bb062e012189ff52b81c0ff9859dc6f348cc/P1/Wiki%20images/putname.png)
 
