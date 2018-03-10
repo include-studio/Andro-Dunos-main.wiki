@@ -180,7 +180,7 @@ Andro Dunos contains a few number of basic mechanics. The player can use the joy
 
 If the attack has upgraded and the player keeps on the button, the ship will activate his special wepon ultimate (these will change acording to the wepon that player uses at this moment).
 
-The game imposes one basic rule, if any enemy, projectile, or the border of the screen makes collision with the ship, it blows up and the player loses one life. 
+The game imposes one basic rule, if any enemy, projectile, or the border of the screen makes collision with the ship, it blows up and the player loses one life. The ship has only two lifes, when the playes deads a countdown appears and the player has to put on a coin or surrender and end game. 
 
 There are two bonus objects, the first is marked "B" ( Bonus Item ) and can multiply the score at the end of the level, especially if we took them all. The last available item speaks for itself, it is basically the 1up. If the player takes any of these objects during the game, the player will gain 1000 points
 
@@ -201,6 +201,8 @@ The most important events to be raised, are the midbosses or minibosses and the 
 _Every time the player dies, it loses one power level until 0 except the blue one_
 
 ![Power ups secuency](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Power%20ups.gif)
+
+When the run ends, the player could writte his name and save the score earned. If the player defeat the final boss and beat the game, it will continue playing a new run aftes the credits ends.
 
 ## Controls
 
