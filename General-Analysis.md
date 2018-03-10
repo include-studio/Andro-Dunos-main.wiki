@@ -40,11 +40,6 @@ STANDARD RESOLUTION
          Resolution: 336 Pixels       Resolution: 240 Lines
          Clock Freq: 7.16 MHz
 
-* Controls:
-
-Joystick: 8-way
-
-Buttons: 2 [Fire|Special Weapon]
 
 Nowadays, the game has been ported on flash and a lot of emulators like MAME or Dolphin Emulator.
 
