@@ -116,7 +116,7 @@ Andro Dunos contains a few number of basic mechanics. The player can use the joy
 
 ![Type of Weapons.png](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type%20of%20Weapons.png)
 
-If the attack has upgraded and the player keeps on the button, the ship will activate his special wepon ultimate (these will change acording to the wepon that player uses at this moment).
+If the attack has upgraded and the player keeps on the button, the ship will activate his special weapon ultimate (these will change acording to the weapon that player uses at this moment).
 
 The game imposes one basic rule, if any enemy, projectile, or the border of the screen makes collision with the ship, it blows up and the player loses one life. The ship has only two lifes, when the playes deads a countdown appears and the player has to put on a coin or surrender and end game. 
 
@@ -148,7 +148,7 @@ The controls are very simple, there are only 3 of them:
 * Joystick whit 8 different ways to move the ship.
 * Shoot Button
 * Change weapon
-If the attack has upgraded and the player keeps on the button, the ship will activate his special wepon ultimate (these will change acording to the wepon that player uses at this moment).
+If the attack has upgraded and the player keeps on the button, the ship will activate his special weapon ultimate (these will change acording to the weapon that player uses at this moment).
 
 Another control, if we could define it "control", colud be the coin system, when the player puts a coin into the machine, the ship will revive after dying pressing the respective button.
 
