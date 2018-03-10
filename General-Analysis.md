@@ -82,4 +82,6 @@ Andro Dunos (or ン デ デ ノ ノ ス in japanese) was developed by Visco and 
 * Programmer: R.Mutoh (Danna City)
 * Character design: Yuji Masuda, Tel.Y Yasushi
 
+![ng mini](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/ng-mini.png)
+
 Back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
