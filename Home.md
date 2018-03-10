@@ -27,7 +27,7 @@ Do you want to see how are we doing?
 * [Github repository](https://github.com/include-studio/Andro-Dunos-main)
 * [Public Trello](https://trello.com/b/NT6Epw6B/projecte-i)
 
-If you want more information check out our [web](https://include-studio.github.io/Andro-Dunos/).
+If you want more information check out our [web](https://include-studio.github.io/Andro-Dunos-main/).
 
 ## Index
 
