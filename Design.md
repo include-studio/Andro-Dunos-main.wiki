@@ -158,7 +158,7 @@ There are two bonus objects, the first is marked "B" ( Bonus Item ) and can mult
 
 The most important events to be raised, are the midbosses or minibosses and the big boss at the final of the stage.
 
-**Powers**
+**Powers up** 
 
 * Blue: Maximum level is 7. The basic weapon the player has, it will shoot every time the player presses de button
 
@@ -169,6 +169,8 @@ The most important events to be raised, are the midbosses or minibosses and the 
 * Green: Maximum level is 4. This one doesn't shoot, it's a shield so it defends the ship from any incoming damage (bullet, colision). When this weapon is leveled up, the player will gain five extra damage resistance.
 
 _Every time the player dies, it loses one power level until 0 except the blue one_
+
+![Power ups secuency](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Power%20ups.gif)
 
 ## Controls
 
