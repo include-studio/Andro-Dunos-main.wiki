@@ -1,6 +1,6 @@
 ## Narrative structure
 
-A war against space invaders has been raging on for so long that it seems to have always been like that. Humanity has developed a new technology based on a source of unknown and infinite power. Unfortunately, it was only possible to build two ships. Failure is not allowed.
+An intensive battle agains space invaders has been raging on for so long. If humanity doesn't combat with all of his  developed new technology the earth will be dominated! So... with only 2 ships, humanity need defeat aliens. Failure is not allowed.
 
 As we will see, all this is just to justify a simultaneous 2-players mode and certain environments. In the defense of Visco, few games of the genre have an interesting history and this is not a disadvantage to become a success.
 
