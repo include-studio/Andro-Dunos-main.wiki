@@ -182,5 +182,7 @@ If the attack has upgraded and the player keeps on the button, the ship will act
 
 Another control, if we could define it "control", colud be the coin system, when the player puts a coin into the machine, the ship will revive after dying pressing the respective button.
 
+![Controls](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Controls.png)
+
 
 Back to [Home Page](https://github.com/include-studio/Andro-Dunos-main/wiki)
