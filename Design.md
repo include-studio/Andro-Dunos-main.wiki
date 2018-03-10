@@ -18,7 +18,7 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  SCORE  |  HIT POINTS (normal gun 1) |  ITEM  |  STAGES WHERE IT IS FOUND
 | :----------: | :--------: | :--------------------: | :----: | :----: | :----: | :------: |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/1.%20Waving%20ships)| Waving ships| Innofensive spaceships moving like waves and rotating | 100 p | 1 | - | 1,2,4,6,7 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/2.%20Item%20ship) | Item ship| Innofensive spaceship with a loop movement that has an item | 100 p | 1 | 1 random power | 1,2,4,6,7 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/2.%20Item%20ship) | Item ship| Innofensive spaceship with a loop movement that has an item | 100 p / 500 p (power) | 1 | 1 random power | 1,2,4,6,7 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/3.%20Fast%20ship) | Fast ship| Innofensive spaceships which go very fast | 150 p | 1 | - | 1,2,4,6,7 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/4.%20Green%20mini%20ship) | Green mini ship| Innofensive spaceships which go very fast and go forward and backwards| 150 p | 1 | - | 1,2,4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage1/5.%20Enemy%20vending%20machine) | Enemy vending machine| Innofensive strucrure which delivers mini green and tiny red ships| 600 p | 5 | - | 1,2 |
@@ -84,119 +84,54 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
                         O =-=-=-=-=-=-=-=-=-=- O
                         |  Level 1 - The Moon  |
                         O =-=-=-=-=-=-=-=-=-=- O
+
 Boss Fight: Revolving Circle
 Difficulty: 1
-
-Surprisingly, this boss is easy. It will disengage its surrounding body and
-leave just its core which is easy to damage, fire a spray of bullets and it
-will reassemble and do a circle around the screen. When it nears death it will
-shoot an arch of bullets which are easy to avoid and revolve around the screen
-a few more times than usual before disassembling. Keep it up and you win.
-
-------
 
                         O =-=-=-=-=-=-=-=-=-=-=-=-=-= O
                         |  Level 2 - Mechanized Unit  |
                         O =-=-=-=-=-=-=-=-=-=-=-=-=-= O
 
-------
 Midboss Fight: Rolling Gunner
 Difficulty: 5
 
-This midboss is tough. The two side guns shoot at you in a cross type pattern
-and the main gun will shoot in a 3-way multispray of bullets and the whole 
-thing will try to trap you between and the way by trying to ram you.
-
-------
 Boss Fight: Gatling Gunship
 Difficulty: 1
-
-The boss is a piece of cake compared to the miniboss. The real threat is the closing floors and
-ceilings which the boss won't try to shoot through.
-
-------
 
                         O =-=-=-=-=-=-=-=-= O
                         |  Level 3 - Alien  |
                         O =-=-=-=-=-=-=-=-= O
 
-------
 Boss Fight: Triple Tounge
 Difficulty: 4
-
-For the first part, this fight is a cinch as you blast the boss while avoiding
-its three tounges. It will shoot one at you then stay then shoot another at
-your current location, then a third one does the same as the first one retracts
-and the other two will retract too one at a time. Shoot its eye while avoiding
-the first tounge then avoid the other two and continue shooting as they retract
-themselves. Soon the "forehead" will come off and lob pellets at your ship so
-its now a cruel fight as you have to avoid the tounges and pellets.
-
-------
 
                         O =-=-=-=-=-=-=-=-=- O
                         |  Level 4 - Cavern  |
                         O =-=-=-=-=-=-=-=-=- O
 
-------
 Boss Fight: Flamethrower Tank
 Difficulty: 2/5
-
-Avoiding the flames and the dispatched ships on the top.
-It lobs swarms of lasers blasts on you and they are very hard to avoid.
-
-------
 
                         O =-=-=-=-=-=-=-=-=-=-= O
                         |  Level 5 - Meteorite  |
                         O =-=-=-=-=-=-=-=-=-=-= O
 
-------
 Boss Fight: Meteor Mothership
 Difficulty: 4
-
-Two drones appear on the top and bottom each and shoot a laser in your direction
-then when it opens up, it fires a wave of rings and
-exposes its core as well as fire rockets.
-
-------
 
                         O =-=-=-=-=-=-=-=-=-=-=-= O
                         |  Level 6 - Secret Base  |
                         O =-=-=-=-=-=-=-=-=-=-=-= O
 
-------
 Boss Fight: Floating City
 Difficulty: 8
-
-This boss doesn't seen that tough. It opens
-up and avoid the lasers and the drones it dispatches. 
-
-When the base comes off, watch for the sides to rise and avoid the same old
-pattern as before as you attack where the base used to be and avoid the bullets
-and lasers. Once the bottom is destroyed. Boy this thing wants you dead as
-it sends heat seeking beams and sprays bullets from the top.
-
-------
 
                         O =-=-=-=-=-=-=-=- O
                         |  Level 7 - Core  |
                         O =-=-=-=-=-=-=-=- O
 
-
-------
 Boss Fight: Core
 Difficulty: 1
-
-Avoid the big laser as it goes on and off then when the core is exposed, shoot
-at it and avoid the bullets and thats it.
-
-------
-
-All there is left to do is escape this place. Once out, you face the last boss
-of the game finally.
-
-------
 
                         O =-=-=-=-=-=-=-=-=-=-=-= O
                         |  Level 8 - Final Boss   |
@@ -204,11 +139,6 @@ of the game finally.
 
 Last Boss Fight: Brain Ship
 Difficulty: 7
-
-Shoot the brain while avoiding the laser beams from the revolving guns around
-the ship. T Once the ship is destroyed,
-only the brain remains. Avoid the mini
-brains and it dies easily if you avoid its charges.
 
 ------
 
@@ -222,12 +152,23 @@ If the attack has upgraded and the player keeps on the button, the ship will act
 
 The game imposes one basic rule, if any enemy, projectile, or the border of the screen makes collision with the ship, it blows up and the player loses one life. 
 
-There are two bonus objects, the first is marked "B" ( Bonus Item ) and can multiply the score at the end of the level, especially if we took them all. The last available item speaks for itself, it is basically the 1up.
+There are two bonus objects, the first is marked "B" ( Bonus Item ) and can multiply the score at the end of the level, especially if we took them all. The last available item speaks for itself, it is basically the 1up. If the player takes any of these objects during the game, the player will gain 1000 points
 
 ![Bonus Items](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/Bonus%20items.png)
 
 The most important events to be raised, are the midbosses or minibosses and the big boss at the final of the stage.
 
+**Powers**
+
+* Blue: Maximum level is 7. The basic weapon the player has, it will shoot every time the player presses de button
+
+* Orange: Maximum level is 5. The secondary weapon type, it will shoot above or down the player's ship and it won't shoot as fast as the pressed button type.
+
+* Yellow: Maximum level is 5. It shoots missiles that follows the enemies.
+
+* Green: Maximum level is 4. This one doesn't shoot, it's a shield so it defends the ship from any incoming damage (bullet, colision). When this weapon is leveled up, the player will gain five extra damage resistance.
+
+_Every time the player dies, it loses one power level until 0 except the blue one_
 
 ## Controls
 
