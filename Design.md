@@ -74,8 +74,7 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Fish%20ships.png)| Fish ships| A little ship that comes out of water like a fish | 100 p | 1  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Upgraded%20turret.png)| Upgraded turret | An actual turret which looks more powerfull and newer | 800 p | 6 | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Ruler%20ship.png)| Ruler ship | A spaceship that opens up its wings straight vertically and shoots a burst| 800 p | 13 | - | 4,6 |
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Boss%204.png)| Boss 4 | A tank that shoots fire and then laser blasts| 40000 p | 120 aprox. | - | 4 |
-
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Boss%204.png)| Boss 4 | A tank that shoots fire and then laser blasts| 40000 p | 120 aprox. | - | 4 | 
 photo | Delta ship | Moves in semicircle | 200 p | 2 | 5 |
 photo | Rock | Moves forward slowly | 300 p | 2 | 5 |
 photo | X ship | Moves in semicircles and stops in any position | Shots to player's position | 150 p | 2 | 5 |
@@ -88,8 +87,7 @@ photo | Steel ship | Moves back and opens his wings, hard to defeat | 400 p | 6 
 photo | Rock ship | Miniboss, starts on the left edge of the screen and goes to right | 20 000 p | 20 | 5 |
 photo | Tubes | Static | 100 p | 6 | 5 |
 photo | Green ship | | 200 p | 2 | 5 | 
-photo | Boss 5 | | 40 000 p | 110 | 5
-
+photo | Boss 5 | | 40 000 p | 110 | 5 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Boomerang.png)| Shuriken | It's as deathly as a ninja shuriken| 50 p | 1 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Cool%20ship.png)| Cool ship| Good looking green and orange ship, it's fast and shoots long lasers | 100 p | 2 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Yellow%20cool%20ship.png)| Yellow cool ship| Good looking yellow and white ship, it's fast but weak | 200 p | 1 | - | 5,6 |
