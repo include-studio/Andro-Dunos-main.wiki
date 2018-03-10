@@ -146,7 +146,7 @@ Difficulty: 7
 
 Andro Dunos contains a few number of basic mechanics. The player can use the joystick control to move the ship freely around the screen. Also can shoot and change the weapon according as the environment. 
 
-![Type of Weapons.png](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/Type%20of%20Weapons.png)
+![Type of Weapons.png](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type%20of%20Weapons.png)
 
 If the attack has upgraded and the player keeps on the button, the ship will activate his special wepon ultimate (these will change acording to the wepon that player uses at this moment).
 
@@ -154,7 +154,7 @@ The game imposes one basic rule, if any enemy, projectile, or the border of the 
 
 There are two bonus objects, the first is marked "B" ( Bonus Item ) and can multiply the score at the end of the level, especially if we took them all. The last available item speaks for itself, it is basically the 1up. If the player takes any of these objects during the game, the player will gain 1000 points
 
-![Bonus Items](https://github.com/include-studio/Andro-Dunos/blob/master/P1/Wiki%20images/Bonus%20items.png)
+![Bonus Items](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Bonus%20items.png)
 
 The most important events to be raised, are the midbosses or minibosses and the big boss at the final of the stage.
 
