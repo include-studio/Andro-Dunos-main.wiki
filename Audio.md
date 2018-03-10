@@ -103,7 +103,7 @@ You can find music files in [this folder](https://github.com/include-studio/Andr
 
 [Name Entry](https://github.com/include-studio/Andro-Dunos-main/blob/master/Assets/Audio/Music/19_Name-Entry-Loop.ogg)
 
-![name entry](https://github.com/include-studio/Andro-Dunos-main/blob/9b85bb062e012189ff52b81c0ff9859dc6f348cc/P1/Wiki%20images/putname.png)
+![name entry](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/putname.png)
 
 ## Effects 
 You will find all special effects files in [this folder](https://github.com/include-studio/Andro-Dunos-main/tree/master/Assets/Audio/FX)
