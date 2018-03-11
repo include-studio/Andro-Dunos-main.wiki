@@ -1,8 +1,8 @@
 ## Narrative structure
 
-An intensive battle agains space invaders has been raging on for so long. If humanity doesn't combat with all of his  developed new technology the earth will be dominated! So... with only 2 ships, humanity need defeat aliens. Failure is not allowed.
+An intensive battle against space invaders has been raging on for so long. If humanity doesn't combat with all of his  developed new technology the earth will be dominated! So... with only 2 ships, humanity need defeat aliens. Failure is not allowed.
 
-As we will see, all this is just to justify a simultaneous 2-players mode and certain environments. In the defense of Visco, few games of the genre have an interesting history and this is not a disadvantage to become a success.
+As we will see, all this is just to justify a simultaneous 2-players mode and certain environments. In defense of Visco, few games of the genre have an interesting history and this is not a disadvantage to become a success.
 
 At that, there is no proper intro. A small 2-player mode demo alternates with a title screen and a highscore list before start playing.
 
