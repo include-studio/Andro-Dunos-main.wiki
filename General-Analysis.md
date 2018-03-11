@@ -26,19 +26,14 @@ As well, was marketed as 24-bit, its CPU is technically a parallel processing 16
 
 It was launched by two Neo Geo Systems, MVS and AES. The MVS was the one where was originally launched Andro Dunos, that system was a success during the 1990s, due to the cabinet's low cost, six ROM slots and compact size. But in other hand, we have the AES (Advanced Entertainment System), a home console version. It was originally launched as a rental console for video game stores in Japan (called Neo Geo Rental System).
 
+The resolution is 320x224 pixels. Neo Geo counted with a palette with 65.536 colors but it could display 4.096 colors and 380 sprites on the screen at the same moment. The aspect ratio is 4:3.
+
 Andro Dunos is one of the smallest games in terms of memory, it only uses a 34 Megabit Cartridge. That makes him one of the best games 	as far as standard  "raster" resolution is concerned.
 
-STANDARD RESOLUTION
 
-               HORIZONTAL                    VERTICAL
-     Scan Frequency: 15.72 KHz    Scan Frequency: 60.0 Hz
-        Scan Period: 63.6 µSec       Scan Period: 16.7 mSec
-       Active Video: 46.9 µSec      Active Video: 15.3 mSec
-        Video Delay: 11.9 µSec       Video Delay:  1.2 mSec
-         Sync Pulse:  4.7 µSec        Sync Pulse:  0.2 mSec
-          Scan Line: 456 Pixels           Screen: 262 Lines
-         Resolution: 336 Pixels       Resolution: 240 Lines
-         Clock Freq: 7.16 MHz
+
+
+
 
 
 Nowadays, the game has been ported on flash and a lot of emulators like MAME or Dolphin Emulator.
