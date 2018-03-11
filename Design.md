@@ -23,6 +23,12 @@ DIFFICULTY: 1
 In this level the difficulty increases because there’s more chaos, but there’s nothing better for this stage to change between the weapons for each type of enemy. The start of this game is not too difficult but when the player enters to the elevator, there’s when he/she needs to pay more attention in the turrets. After the elevator it comes the miniboss, there’s not much to say because it’s relatively easy. Then it comes a little more of enemies before the player fights the boss, which is quite easy due to the structures’ slow movement and the horizontal shots of the boss.
 DIFFICULTY: 3
 
+* Stage 3: Alien
+
+This level isn’t somewhere in the outside space, it’s inside an alien so, what it really means is that the enemies are going totally new so the real difficulty of this stage is that the player doesn’t really knows what the enemies are going to do. Apart from that, the enemies are quite easy. Finally, the stage’s boss is quite easy due to the fact that its “tongues” are quite predictable.
+
+DIFFICULTY: 3
+
 ### Enemies: 
 
 |  IMAGE  |  NAME  |  DESCRIPTION  |  SCORE  |  HIT POINTS (normal gun 1) |  ITEM  |  STAGES WHERE IT IS FOUND
