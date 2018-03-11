@@ -30,18 +30,15 @@ The resolution is 320x224 pixels. Neo Geo counted with a palette with 65.536 col
 
 Andro Dunos is one of the smallest games in terms of memory, it only uses a 34 Megabit Cartridge. That makes him one of the best games 	as far as standard  "raster" resolution is concerned.
 
-
-
-
-
-
-
 Nowadays, the game has been ported on flash and a lot of emulators like MAME or Dolphin Emulator.
 
 ## History of the game
 
 Andro Dunos (or ン デ デ ノ ノ ス in japanese) was developed by Visco and distributed by SNK in 1992 on Neo-Geo MVS and Neo-Geo AES (NGM / NGH 049).      
-                                                          
+
+Visco Corporation was founded in Japan in 1982 by Tetsuo Akiyama. It is a software company that used to develop videogames for arcade, NES, NeoGeo and Nintendo 64.
+Nowadays, the company produces slot machines for casinos and flat TVs.
+                
 ![Visco logo](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Visco_Logo.png)
 
 * Release date:
