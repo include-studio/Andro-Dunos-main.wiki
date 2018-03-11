@@ -133,9 +133,8 @@ DIFFICULTY: 3
 
 Andro Dunos contains a few number of basic mechanics. The player can use the joystick control to move the ship freely around the screen. Also can shoot and change the weapon according as the environment. 
 
-![Type of Weapons.png](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type%20of%20Weapons.png)
 
-If the attack has upgraded and the player keeps on the button, the ship will activate his special weapon ultimate (these will change acording to the weapon that player uses at this moment).
+
 
 The game imposes one basic rule, if any enemy, projectile, or the border of the screen makes collision with the ship, it blows up and the player loses one life. The ship has only two lifes, when the playes deads a countdown appears and the player has to put on a coin or surrender and end game. 
 
@@ -159,7 +158,64 @@ _Every time the player dies, it loses one power level until 0 except the blue on
 
 ![Power ups secuency](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Power%20ups.gif)
 
-When the run ends, the player could writte his name and save the score earned. If the player defeat the final boss and beat the game, it will continue playing a new run aftes the credits ends.
+If the attack has upgraded and the player keeps on the button, the ship will activate his special weapon ultimate (these will change acording to the weapon that player uses at this moment).
+
+The ship has 4-types of arsenal: 
+
+### Type-1
+Blue (Normal): Normal basic bullets that moves horitzontally.
+
+Level Up: Adds more bullets, that makes increase the damage and space area since level 7. There are levels where only increment the damage.
+
+Orange (Fin-tail):Launch missiles to the right making a diagonal trajectory downwards or upwards.
+
+Level Up: At level 1 adds one diagonal down missile, at level 2 one movin diagonal up, and at level 3 kepp 2 missiles above and below.
+
+Green (Rolling): Shields move in circles around the ship.
+
+
+Ultimate weapon: Clears a very significaly part of the screen making big damage, the "shot" starts in the position of the ship and mover fast to the right horitzontly as the top of the screen.
+
+### Type-2
+Blue (Reverse): Orange bullets that are shot in both sides left and right, the damage is less the type-1.
+
+Level Up: Adds more bullets and more damage. Increase the height and width of the projectile.
+
+Orange (Hawk): Bombs that move in a straight line above or below the player's ship, vertically or diagonally to the right.
+
+Level Up: Adds more bombs. One moving vertically down at level 1, one added moving up at level 2, and 1 added both above and below at level 4 moving diagonally forwards (to the right).
+
+Green (Side): The shields defend the top and bottom of the player's ship in a vertical formation.
+
+Ultimate weapon: A lot of projectiles in cone form takes fire at to sides to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
+
+### Type-3
+Blue (Laser): Green short laser beams that move on a straight line, but which direction and amount changes depending on the level.
+
+Level Up: Adds more lasers and more damage and the direction changes, now could shot diagonal at both sides.
+
+Orange (Normal): Bombs that move up or down from the player's ship with a curved trajectory.
+
+Level Up: Adds more bombs. One moving down forwards (right) at level 1, one added moving up forwards at level 2, and 1 added both above and below moving backwards (left) at level 4.
+
+Green (Front): The shields defend the front (right) of the player's ship in a vertical formation.
+
+Ultimate weapon: A big continous laser with 3 radious appears, these rotate 360º infalting damage all enemies the make collision.
+
+### Type-4
+Blue (Way): White-purple bullets that moves to the right within a cone shape. The damage is less than others types but the range is better
+
+Level Up: Adds more bullets and more damage per bullet, both increase the effect area.
+
+Orange (Laser): Appears a type-3 laser that mover diagonal to de left.
+
+Level Up: Adds more lasers. At level 1 add a vertical new laser , two more added moving diagonally backwards at level 2.
+
+Green (Rear): The shields defend the back (left) of the player's ship in a vertical formation.
+
+Ultimate weapon: The ultimate starts on the player's ship and goes on at the front of the right screen, it has 2 bursts.
+
+When the run ends, the player could writte his name and save the score earned. If the player defeat the final boss and beat the game, it will continue playing a new run after the credits ends.
 
 ## Controls
 
