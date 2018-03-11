@@ -37,6 +37,9 @@ The user interface is divided in different parts. on the bottom right corner the
 The player interfaces are composed by: the puntuation, number of lives, type of gun is activated with a number in every gun that represents the level of that power and, finally, a bar that shows when you charge the special attack.
 
 ![ui](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/andro_UI.jpg)
+
+When you finish a stage beating the boss, appears a screen where you can move and shoot, during that screen appears clear bonus and the puntuation increases as number of "B" item has you collected. After that there is an animation the ship passing to the next stage.
+![stageclear1](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage_clear.png)![stageclear2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage_clear2.png)![stageanimation](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage-stage%20animation.png)
 ## Game over
 
 ![credits](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/credits.png)
