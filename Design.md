@@ -205,6 +205,9 @@ If the attack has upgraded and the player keeps on the button, the ship will act
 The ship has 4-types of arsenal: 
 
 ### Type-1
+
+![Basicc Type-1](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type1.gif)
+
 Blue (Normal): Normal basic bullets that move horizontally.
 
 Level Up: Adds more bullets, that makes increase the damage and space area since level 7. There are levels where only increment the damage.
@@ -217,6 +220,9 @@ Green (Rolling): Shields move in circles around the ship.
 Ultimate weapon: Clears a very scientifically part of the screen doing big damage, the "shot" starts in the position of the ship and mover fast to the right horitzontly as the top of the screen.
 
 ### Type-2
+
+![Basicc Type-2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type2.gif)
+
 Blue (Reverse): Orange bullets that are shot on both sides left and right, the damage is less the type-1.
 
 Level Up: Adds more bullets and more damage. Increase the height and width of the projectile.
@@ -230,6 +236,9 @@ Green (Side): The shields defend the top and bottom of the player's ship in a ve
 Ultimate weapon: A lot of projectiles in cone form takes fire at to sides to the rear (left) of the player covering a cone-shaped area and to the front (right) following two diagonal straight lines, damaging all enemies that the bullets hit.
 
 ### Type-3
+
+![Basicc Type-2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type3.gif)
+
 Blue (Laser): Green short laser beams that move on a straight line, but which direction and the amount changes depending on the level.
 
 Level Up: Adds more lasers and more damage and the direction changes, now could shoot diagonally at both sides.
@@ -243,6 +252,9 @@ Green (Front): The shields defend the front (right) of the player's ship in a ve
 Ultimate weapon: A big continous laser with 3 radious appears, these rotate 360º infalting damage all enemies the make collision.
 
 ### Type-4
+
+![Basic Type-4](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Type4.gif)
+
 Blue (Way): White-purple bullets that move to the right within a cone shape. The damage is less than others types, but the range is better.
 
 Level Up: Adds more bullets and more damage per bullet, both increase the effective area.
