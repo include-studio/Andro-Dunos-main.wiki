@@ -5,7 +5,7 @@ The ship has four types of weapons, which can be upgraded, progressing through t
 
 "On one hand, this game has a deep and engaging weapons system that is far superior to those implemented in many shooters that are far more familiar to the general populace. On the other hand, that weapon system is somewhat wasted, as it is used in an unoriginal game with bland graphics (by the standards of the Neo-Geo) and poor music. A game which derives much of its difficulty from assaulting you with as many enemies and bullets as the system can seemingly fit on the screen at once. A game that seems to be a pale imitation of genre classics like Gradius or R-Type".- _Review by Overdrive_
 
-Visco, in less than three months after Last Resort's release, releases Andro Dunos on Neo · Geo MVS on June 15th in 1992 and then on July 17th on console the same year. The company is not very famous so he will have to make a hard place in the market alongside the Gradius, Thunder Cross II, Zero Wing, Salamander and especially ... Last Resort, also released on Neo · Geo.
+Visco, in less than three months after Last Resort's release, releases Andro Dunos on Neo · Geo MVS on June 15th in 1992 and then on July 17th on console the same year. The company was not very famous so he had to make a hard place in the market alongside the Gradius, Thunder Cross II, Zero Wing, Salamander and especially Last Resort, also released on Neo · Geo.
 
 * **Gradius III (1985) gameplay**
 
