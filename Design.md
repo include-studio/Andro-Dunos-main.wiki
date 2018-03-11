@@ -14,8 +14,14 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 ### Difficulty:
 
 * Stage 1: The Moon
+
 Even though the tutorial explains the player how to play, it needs practice to learn how to play. That’s the main purpose of the first level where most of the enemies don’t shoot and all that the player needs to do is dodge them. It’s also true that when the spaceship goes underground the difficulty raises a little bit with the miniboss. Finally, the Boss isn’t difficult all the player has to do is dodge the slow bullets and dodge its slow movement.
 DIFFICULTY: 1
+
+* Stage 2: The Mechanized Unit
+
+In this level the difficulty increases because there’s more chaos, but there’s nothing better for this stage to change between the weapons for each type of enemy. The start of this game is not too difficult but when the player enters to the elevator, there’s when he/she needs to pay more attention in the turrets. After the elevator it comes the miniboss, there’s not much to say because it’s relatively easy. Then it comes a little more of enemies before the player fights the boss, which is quite easy due to the structures’ slow movement and the horizontal shots of the boss.
+DIFFICULTY: 3
 
 ### Enemies: 
 
