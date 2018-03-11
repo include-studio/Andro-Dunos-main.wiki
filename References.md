@@ -6,6 +6,7 @@ General Analysis
 * http://www.neogeospirit.com/tests/androdunos_test.htm
 * https://www.arcade-museum.com/game_detail.php?game_id=6886
 * https://www.arcade-museum.com/monitor.html#R
+* https://www.arcade-history.com/?n=andro-dunos-model-ngm-049&page=detail&id=82
 
 Design
 * http://emultest.free.fr/ngandrodunos.htm
