@@ -117,22 +117,22 @@ DIFFICULTY: 8
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Boss%202.png) | Boss 2 | Easy boss with closing doors and two awesome cannons | 40000 p | 60 aprox. | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Bomb%20dispensator.png) | Bomb dispensator | Dangerous bombs deploys, easy to kill | 200 p | 2 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Boss%202.png) | Boss 2 | Easy boss with closing doors and two awesome cannons | 40000 p | 60 aprox. | - | 2 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Egg.png) | Egg | Inoffensive eggs that moves in waves as group | 100 p | 1 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Sperm%20ship.png)  | Alien ship | Inoffensive, moves forward | 250 p | 4 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Something.png)| Alien worm | Launches three shots in arc | 500 p | 4 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Cutting%20cell.png) | Alien Scolopendra | Moves forward like a misile | 200 p | 4 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Fly.png) | Adipose tissue | Inoffensive moves up and down slowly | 200 p | 1 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Sperm.png) | Alien tadpole | Moves forward and launches a ball | 150 | 1 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Leviathan.png) | Alien centipede | moves in waves forward and back | unkown |  Unkillable?? | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Seahorse.png) | Alien C | Inoffensive, moves in waves | 250 p | 3 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Bee.png) | Bee | Moves in little waves and extends his tongue to ships position | 200 p | 3 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Beatle.png) | Alien cockroach | Inoffensive, moves in diagonal | 200 p | 3 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Antbear.png) | Alien 2 | Moves forward and makes a semicircle, launches two rows of three shots in arc | 150 p | 2 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Reinforced%20sperm.png) | Alien balloon | Inoffensive, moves forward  | 300 p | 3 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Centipede.png) | Alien chrysalis | Inoffensive, diagonal movement | 200 p | 3 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Jellyfish%20cell.png) | Alien jumper | Inofensive, little diagonal movements | 100 p | 2 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Little%20brain.png) | Alien ball | Shoots forward once | 150 p | 2 | 3 |
- ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Boss%203.png) | Boss 3 | Static boss that extens his arms to player's position | 30 000 | 110 aprox | 3 
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Egg.png) | Egg | Inoffensive eggs that moves in waves as group | 100 p | 1 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Sperm%20ship.png)  | Alien ship | Inoffensive, moves forward | 250 p | 4 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Something.png)| Alien worm | Launches three shots in arc | 500 p | 4 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Cutting%20cell.png) | Alien Scolopendra | Moves forward like a misile | 200 p | 4 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Fly.png) | Adipose tissue | Inoffensive moves up and down slowly | 200 p | 1 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Sperm.png) | Alien tadpole | Moves forward and launches a ball | 150 | 1 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Leviathan.png) | Alien centipede | moves in waves forward and back | unkown |  Unkillable for lvl 1 weapon | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Seahorse.png) | Alien C | Inoffensive, moves in waves | 250 p | 3 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Bee.png) | Bee | Moves in little waves and extends his tongue to ships position | 200 p | 3 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Beatle.png) | Alien cockroach | Inoffensive, moves in diagonal | 200 p | 3 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Antbear.png) | Alien 2 | Moves forward and makes a semicircle, launches two rows of three shots in arc | 150 p | 2 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Reinforced%20sperm.png) | Alien balloon | Inoffensive, moves forward  | 300 p | 3 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Centipede.png) | Alien chrysalis | Inoffensive, diagonal movement | 200 p | 3 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Jellyfish%20cell.png) | Alien jumper | Inofensive, little diagonal movements | 100 p | 2 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Little%20brain.png) | Alien ball | Shoots forward once | 150 p | 2 | - | 3 |
+ ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%203/Boss%203.png) | Boss 3 | Static boss that extens his arms to player's position | 30 000 | 110 aprox | - | 3 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/column.png) | Column | It's a green stalagnate, destroy it if you want to pass| 0 p | 15  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/triple-cannon%20ship.png) | Triple-cannon ship| A red two-cannon ship that turns into a three-cannon ship | 600 p | 6  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Big%20ship.png) | Big ship| A green tanky ship  | 0 p | 30  | - | 4 |
