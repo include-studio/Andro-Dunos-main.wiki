@@ -1,7 +1,7 @@
 ## Genre, similar games & market positioning
 
-Andro Dunos is an horizontal scrolling arcade game from the shoot'em up family (shmup). Players command a battleship and have been sent to end a long war against an alien race.
-The ship has four basic weapons that can be upgraded by collecting bonuses as you progress through the different levels.
+Andro Dunos is an horizontal scrolling arcade game from the shoot'em up family (shmup). The player commands a battleship and its purpouse is to end a war against the aliens.
+The ship has four types of weapons, which can be upgraded, progressing through the different levels.
 
 "On one hand, this game has a deep and engaging weapons system that is far superior to those implemented in many shooters that are far more familiar to the general populace. On the other hand, that weapon system is somewhat wasted, as it is used in an unoriginal game with bland graphics (by the standards of the Neo-Geo) and poor music. A game which derives much of its difficulty from assaulting you with as many enemies and bullets as the system can seemingly fit on the screen at once. A game that seems to be a pale imitation of genre classics like Gradius or R-Type".- _Review by Overdrive_
 
