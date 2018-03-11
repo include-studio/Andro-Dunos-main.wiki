@@ -7,6 +7,7 @@ General Analysis
 * https://www.arcade-museum.com/game_detail.php?game_id=6886
 * https://www.arcade-museum.com/monitor.html#R
 * https://www.arcade-history.com/?n=andro-dunos-model-ngm-049&page=detail&id=82
+* https://en.wikipedia.org/wiki/Visco_Corporation
 
 Design
 * http://emultest.free.fr/ngandrodunos.htm
