@@ -15,11 +15,15 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 
 * Stage 1: The Moon
 
+![Stage 1](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage1.png)
+
 Even though the tutorial explains the player how to play, it needs practice to learn how to play. That’s the main purpose of the first level where most of the enemies don’t shoot and all that the player needs to do is dodge them. It’s also true that when the spaceship goes underground the difficulty raises a little bit with the miniboss. Finally, the Boss isn’t difficult all the player has to do is dodge the slow bullets and dodge its slow movement.
 
 DIFFICULTY: 1
 
 * Stage 2: The Mechanized Unit
+
+![Stage 2](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage2.png)
 
 In this level the difficulty increases because there’s more chaos, but there’s nothing better for this stage to change between the weapons for each type of enemy. The start of this game is not too difficult but when the player enters to the elevator, there’s when he/she needs to pay more attention in the turrets. After the elevator it comes the miniboss, there’s not much to say because it’s relatively easy. Then it comes a little more of enemies before the player fights the boss, which is quite easy due to the structures’ slow movement and the horizontal shots of the boss.
 
@@ -27,10 +31,15 @@ DIFFICULTY: 3
 
 * Stage 3: Alien
 
+![Stage 3](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage3.png)
+
 This level isn’t somewhere in the outer space, it’s inside an alien so, what it really means is that the enemies are going totally new so the real difficulty of this stage is that the player doesn’t really knows what the enemies are going to do. Apart from that, the enemies are quite easy. Finally, the stage’s boss is quite easy due to the fact that its “tongues” are quite predictable.
 
 DIFFICULTY: 3
+
 * Stage 4: Cavern
+
+![Stage 4](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage4.png)
 
 The difficulty of this stage isn’t high, the enemies are quite the same and there are not many new enemies. It’s true that the stalactites and stalagmites limit movement but it isn’t really the problem. After passing some enemies, the boss comes. This boss has two phases, one really easy and the other not so much. The first is a big flame quite predictable but the other one are random lasers, so the player will need some tries to really know the pattern.
 
@@ -38,11 +47,15 @@ DIFFICULTY: 5
 
 * Stage 5: Meteorite
 
+![Stage 5](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage5.png)
+
 As the stage’s name says, this stage takes place in an area full of meteorites, some of them can be destroyed and others not. So the difficulty is in dodging and destroying both enemies and meteorites. Moreover, this level harbours two minibosses a bit difficult. Finally, the boss is quite easy but the difficulty is in avoiding the meteorites.
 
 DIFFICULTY: 6
 
 * Stage 6: Secret base
+
+![Stage 6](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage6.png)
 
 This level consists of two phases, the first one the player goes straight on beating, or being killed, by numerous enemies. Then the player encounters an enemy which is more difficult to kill and it will accompany the player during a short descent until they arrive at the futuristic city. There the player will meet new enemies which are quite easy but the fact that there are many of them makes the stage difficult. To finish the stage, the boss comes and the fact that makes it hard is that the attacks are difficult to doge and also its little hitbox.
 
@@ -50,13 +63,17 @@ DIFFICULTY: 8
 
 * Stage 7: Core
 
-This level called Core, it’s relatively easy at the beginning of the game but later the space between floor and ceiling gets shorter and the big amount of enemies makes it really difficult even the hit points are low. The boss is one of the easiest of the whole game, it’s strange that the boss before de final boss is that easy but it really is, the lasers are predictable and slow
+![Stage 7](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/stage7.png)
+
+This level called Core, it’s relatively easy at the beginning of the game but later the space between floor and ceiling gets shorter and the big amount of enemies makes it really difficult even the hit points are low. The boss is one of the easiest of the whole game, it’s strange that the boss before de final boss is that easy but it really is, the lasers are predictable and slow.
 
 DIFFICULTY: 7
 
 * Final boss
 
-This is not a stage itself, after beating the seventh boss the player has to pass through some closing barriers and dodge some falling structures, this in fact is not the difficulty of the stage, the real trouble is the final boss. A two phases boss which has some cannons moving around that shoot some quick lasers.
+![Final boss](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/boss8.1.png)
+
+This is not a stage itself, after beating the seventh boss the player has to pass through some closing barriers and dodge some falling structures, this in fact is not the difficulty of the stage, the real trouble is the final boss. A two-phase boss which has some cannons moving around that shoot some quick lasers in the first phase and then the brain remains, which is easier to kill.
 
 DIFFICULTY: 8
 
