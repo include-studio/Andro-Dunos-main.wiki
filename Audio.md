@@ -114,7 +114,7 @@ You will find all special effects files in [this folder](https://github.com/incl
 * HighScore_Name_Entry_Letter_PASS
 * HighScore_Name_Entry_Letter_SELECT
 * Intro_cinematic_both_ships_Start_ENGINES
-### Item
+### Items
 
 * Bonus_PickUp
 * Extra_Life_Pick_Up
