@@ -11,7 +11,11 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 
 ## Analysis of each level
 
-### Items:
+### Difficulty:
+
+* Stage 1: The Moon
+Even though the tutorial explains the player how to play, it needs practice to learn how to play. That’s the main purpose of the first level where most of the enemies don’t shoot and all that the player needs to do is dodge them. It’s also true that when the spaceship goes underground the difficulty raises a little bit with the miniboss. Finally, the Boss isn’t difficult all the player has to do is dodge the slow bullets and dodge its slow movement.
+DIFFICULTY: 1
 
 ### Enemies: 
 
