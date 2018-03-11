@@ -107,21 +107,21 @@ You can find music files in [this folder](https://github.com/include-studio/Andr
 
 ## Effects 
 You will find all special effects files in [this folder](https://github.com/include-studio/Andro-Dunos-main/tree/master/Assets/Audio/FX)
-### UI sounds 
+### UI 
 
 * COIN_inserted
 * Continue_Seconds_COUNTER
 * HighScore_Name_Entry_Letter_PASS
 * HighScore_Name_Entry_Letter_SELECT
 * Intro_cinematic_both_ships_Start_ENGINES
-### Power Up sounds
+### Item
 
 * Bonus_PickUp
 * Extra_Life_Pick_Up
 * Power_Up_Picked
 * Power_Up_UNIT_SHIELDS_EQUIPPED
 * Power_Up_UNIT_SHIELDS_EQUIPPING
-### Boss sounds
+### Bosses
 
 * Boss_1_PADS_DEATTACH
 * Boss_1_Pads_ATTACH_to_core
@@ -143,7 +143,7 @@ You will find all special effects files in [this folder](https://github.com/incl
 * Boss_Midboss_preDeath_EXPLOSION
 * Boss_Midboss_lvl2_UNTIL_DEATH_toloop
 * Boss_Death(1,2,4,5,6,7,8)
-### Enemies sounds
+### Enemies
 
 * Enemy_Green_Rockets_LAUNCHED
 * Enemy_lvl_3_SHOOTING_sound
@@ -153,7 +153,7 @@ You will find all special effects files in [this folder](https://github.com/incl
 * Enemy_Medium_EXPLOSION
 * Enemy_Small_EXPLOSION
 * Enemy_WHITE_SPRITE_Hit
-### Environment sounds 
+### Environment
 
 * Environment_ATTACH_sound
 * Environment_lvl2_Elevator_REACHES_END
@@ -164,7 +164,7 @@ You will find all special effects files in [this folder](https://github.com/incl
 * Environment_Structures_RISING
 * Environment_Vertical_Gravity_Laser_ACTIONING_gravity_change_Loop
 * Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED
-### Player Ship sounds
+### Player
 
 * Charged_Special_Attack_Loop
 * Charging_Special_Attack
