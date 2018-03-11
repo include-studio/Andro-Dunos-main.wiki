@@ -46,7 +46,7 @@ This is the sprite of stage 5.
 
 ## Stage 6 - Secret Base
 
-In this stage the player enters to the final place, a secret base. The player follows a path of orange rocks until he/she arrives to the city. Here we can apply the same rules for the _Mechanized Unit_'s colours and we can add that the city is blue because its dark so, instead of painting it black, blue gives that  coldness and passivity that black doesn't contribute. The final boss is a mini floating city which is so well related to the stage's theme.
+In this stage the player enters to the final place, a secret base. The player follows a path of orange rocks until he/she arrives to the futuristic city. Here we can apply the same rules for the _Mechanized Unit_'s colours and we can add that the city is blue because its dark so, instead of painting it black, blue gives that  coldness and passivity that black doesn't contribute. The final boss is a mini floating city which is so well related to the stage's theme.
 
 This is the sprite of stage 6.
 
