@@ -52,22 +52,22 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Bomb%20dispensator.png) | Bomb dispensator | Dangerous bombs deploys, easy to kill | 200 p | 2 | - | 2 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%202/Boss%202.png) | Boss 2 | Easy boss with closing doors and two awesome cannons | 40000 p | 60 aprox. | - | 2 |
  ![](egg.png) | Egg | Inoffensive eggs that moves in waves as group | 100 p | 1 | 3 |
- photo | Alien ship | Inoffensive, moves forward | 250 p | 4 | 3 |
- photo | Alien worm | Launches three shots in arc | 500 p | 4 | 3 |
- photo | Alien Scolopendra | Moves forward like a misile | 200 p | 4 | 3 |
- photo | Adipose tissue | Inoffensive moves up and down slowly | 200 p | 1 | 3 |
- photo | Alien tadpole | Moves forward and launches a ball | 150 | 1 | 3 |
- photo | Alien centipede | moves in waves forward and back | unkown |  Unkillable?? | 3 |
- photo | Alien C | Inoffensive, moves in waves | 250 p | 3 | 3 |
- photo | Bee | Moves in little waves and extends his tongue to ships position | 200 p | 3 | 3 |
- photo | Alien cockroach | Inoffensive, moves in diagonal | 200 p | 3 | 3 |
- photo | Alien 2 | Moves forward and makes a semicircle, launches two rows of three shots in arc | 150 p | 2 | 3 |
- photo | Alien fly | Inoffensive moves in circles | 200 p | 1 | 3 |
- photo | Alien balloon | Inoffensive, moves forward  | 300 p | 3 | 3 |
- photo | Alien chrysalis | Inoffensive, diagonal movement | 200 p | 3 | 3 |
- photo | Alien jumper | Inofensive, little diagonal movements | 100 p | 2 | 3 |
- photo | Alien ball | Shoots forward once | 150 p | 2 | 3 |
- photo | Boss 3 | Static boss that extens his arms to player's position | 30 000 | 110 aprox | 3 
+ ![](alien ship.png)  | Alien ship | Inoffensive, moves forward | 250 p | 4 | 3 |
+ ![](alien worm.png)| Alien worm | Launches three shots in arc | 500 p | 4 | 3 |
+ ![](alien escolpede.png) | Alien Scolopendra | Moves forward like a misile | 200 p | 4 | 3 |
+ ![](alien tissue.png) | Adipose tissue | Inoffensive moves up and down slowly | 200 p | 1 | 3 |
+ ![](alien tadpole.png) | Alien tadpole | Moves forward and launches a ball | 150 | 1 | 3 |
+ ![](alien centipede.png) | Alien centipede | moves in waves forward and back | unkown |  Unkillable?? | 3 |
+ ![](alien C.png) | Alien C | Inoffensive, moves in waves | 250 p | 3 | 3 |
+ ![](alien bee.png) | Bee | Moves in little waves and extends his tongue to ships position | 200 p | 3 | 3 |
+ ![](alien cocroach.png) | Alien cockroach | Inoffensive, moves in diagonal | 200 p | 3 | 3 |
+ ![](alien 2.png) | Alien 2 | Moves forward and makes a semicircle, launches two rows of three shots in arc | 150 p | 2 | 3 |
+ ![](alien fly.png) | Alien fly | Inoffensive moves in circles | 200 p | 1 | 3 |
+ ![](alien ballon.png) | Alien balloon | Inoffensive, moves forward  | 300 p | 3 | 3 |
+ ![](Chrysalis.png) | Alien chrysalis | Inoffensive, diagonal movement | 200 p | 3 | 3 |
+ ![](jumper.png) | Alien jumper | Inofensive, little diagonal movements | 100 p | 2 | 3 |
+ ![](alien ball.png) | Alien ball | Shoots forward once | 150 p | 2 | 3 |
+ ![](boss3.png) | Boss 3 | Static boss that extens his arms to player's position | 30 000 | 110 aprox | 3 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/column.png) | Column | It's a green stalagnate, destroy it if you want to pass| 0 p | 15  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/triple-cannon%20ship.png) | Triple-cannon ship| A red two-cannon ship that turns into a three-cannon ship | 600 p | 6  | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Big%20ship.png) | Big ship| A green tanky ship  | 0 p | 30  | - | 4 |
@@ -75,19 +75,19 @@ At that, there is no proper intro. A small 2-player mode demo alternates with a 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Upgraded%20turret.png)| Upgraded turret | An actual turret which looks more powerfull and newer | 800 p | 6 | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Ruler%20ship.png)| Ruler ship | A spaceship that opens up its wings straight vertically and shoots a burst| 800 p | 13 | - | 4,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Boss%204.png)| Boss 4 | A tank that shoots fire and then laser blasts| 40000 p | 120 aprox. | - | 4 | 
-photo | Delta ship | Moves in semicircle | 200 p | 2 | 5 |
-photo | Rock | Moves forward slowly | 300 p | 2 | 5 |
-photo | X ship | Moves in semicircles and stops in any position | Shots to player's position | 150 p | 2 | 5 |
-photo | Tiny ship | Moves in diagonal | 150 p | 2 | 5 |
-photo | Blue ship | Moves in circles | 200 p | 3 | 5 |
-photo | Green Ball | Starts static and moves in semicircle | 100 p | 2 | 5 |
-photo | Diamond Ship | Static, launches a couple of shots in diagonal | 150 p | 3 | 5 |
-photo | Yellow cannon | Static, shots to the player's position | 200 p | 2 | 5 |
-photo | Steel ship | Moves back and opens his wings, hard to defeat | 400 p | 6 | 5 |
-photo | Rock ship | Miniboss, starts on the left edge of the screen and goes to right | 20 000 p | 20 | 5 |
-photo | Tubes | Static | 100 p | 6 | 5 |
-photo | Green ship | | 200 p | 2 | 5 | 
-photo | Boss 5 | | 40 000 p | 110 | 5 
+![](deltaship.png) | Delta ship | Moves in semicircle | 200 p | 2 | 5 |
+![](rock.png) | Rock | Moves forward slowly | 300 p | 2 | 5 |
+![](xship.png) | X ship | Moves in semicircles and stops in any position | Shots to player's position | 150 p | 2 | 5 |
+![](tiny ship.png) | Tiny ship | Moves in diagonal | 150 p | 2 | 5 |
+![](blue ship.png) | Blue ship | Moves in circles | 200 p | 3 | 5 |
+![](green ball ship.png) | Green Ball | Starts static and moves in semicircle | 100 p | 2 | 5 |
+![](rombo ship.png) | Diamond Ship | Static, launches a couple of shots in diagonal | 150 p | 3 | 5 |
+![](yellow cannon.png) | Yellow cannon | Static, shots to the player's position | 200 p | 2 | 5 |
+![](steel ship.png) | Steel ship | Moves back and opens his wings, hard to defeat | 400 p | 6 | 5 |
+![](rock ship.png) | Rock ship | Miniboss, starts on the left edge of the screen and goes to right | 20 000 p | 20 | 5 |
+![](tubes.png)| Tubes | Static | 100 p | 6 | 5 |
+![](green shiip.png) | Green ship | | 200 p | 2 | 5 | 
+![](boss vl5.png) | Boss 5 | | 40 000 p | 110 | 5 
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Boomerang.png)| Shuriken | It's as deathly as a ninja shuriken| 50 p | 1 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Cool%20ship.png)| Cool ship| Good looking green and orange ship, it's fast and shoots long lasers | 100 p | 2 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Yellow%20cool%20ship.png)| Yellow cool ship| Good looking yellow and white ship, it's fast but weak | 200 p | 1 | - | 5,6 |
