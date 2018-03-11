@@ -146,6 +146,8 @@ DIFFICULTY: 8
 ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/X%20ship.png) | X ship | Moves in semicircles and stops in any position | Shots to player's position | 150 p | 2 | - | 5 |
 ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/X%20green%20ship.png) | Green Ball | Starts static and moves in semicircle | 100 p | 2 | - | 5 |
 ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/rombo%20ship.png) | Diamond Ship | Static, launches a couple of shots in diagonal | 150 p | 3 | - | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/orange%20big%20ship.png) | Orange Big Ship | A slow big orange ship that goes straight on | 100 p | 10 | - | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Meteorite%20struct.png) | Meteorite struct | Some random structure in a meteorite | 100 p | 10 | - | 5 |
 ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Mini%20meteorite%20ship.png) | Rock ship | Miniboss, starts on the left edge of the screen and goes to right | 20 000 p | 20 | - | 5 |
 ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Meteorite%20tubes.png)| Tubes | Static random tubes | 100 p | 6 | - | 5 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Boss%204.png) | Boss 5 | | 40 000 p | 110 | - | 5 |
