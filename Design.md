@@ -87,20 +87,21 @@ DIFFICULTY: 3
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Upgraded%20turret.png)| Upgraded turret | An actual turret which looks more powerfull and newer | 800 p | 6 | - | 4 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Ruler%20ship.png)| Ruler ship | A spaceship that opens up its wings straight vertically and shoots a burst| 800 p | 13 | - | 4,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Boss%204.png)| Boss 4 | A tank that shoots fire and then laser blasts| 40000 p | 120 aprox. | - | 4 | 
-![](deltaship.png) | Delta ship | Moves in semicircle | 200 p | 2 | 5 |
-![](rock.png) | Rock | Moves forward slowly | 300 p | 2 | 5 |
-![](xship.png) | X ship | Moves in semicircles and stops in any position | Shots to player's position | 150 p | 2 | 5 |
-![](tiny ship.png) | Tiny ship | Moves in diagonal | 150 p | 2 | 5 |
-![](blue ship.png) | Blue ship | Moves in circles | 200 p | 3 | 5 |
-![](green ball ship.png) | Green Ball | Starts static and moves in semicircle | 100 p | 2 | 5 |
-![](rombo ship.png) | Diamond Ship | Static, launches a couple of shots in diagonal | 150 p | 3 | 5 |
-![](yellow cannon.png) | Yellow cannon | Static, shots to the player's position | 200 p | 2 | 5 |
-![](steel ship.png) | Steel ship | Moves back and opens his wings, hard to defeat | 400 p | 6 | 5 |
-![](rock ship.png) | Rock ship | Miniboss, starts on the left edge of the screen and goes to right | 20 000 p | 20 | 5 |
-![](tubes.png)| Tubes | Static | 100 p | 6 | 5 |
-![](green shiip.png) | Green ship | | 200 p | 2 | 5 | 
-![](boss vl5.png) | Boss 5 | | 40 000 p | 110 | 5 
-| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Boomerang.png)| Shuriken | It's as deathly as a ninja shuriken| 50 p | 1 | - | 5,6 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Ruler%20ship.png)| Ruler ship | A spaceship that opens up its wings straight vertically and shoots a burst| 800 p | 13 | - | 4,6 |
+| ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%204/Boss%204.png)| Boss 4 | A tank that shoots fire and then laser blasts| 40000 p | 120 aprox. | - | 4 | 
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/deltaship.png) | Delta ship | Moves in semicircle | 200 p | 2 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/rock.png) | Rock | Moves forward slowly | 300 p | 2 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/xship.png) | X ship | Moves in semicircles and stops in any position | Shots to player's position | 150 p | 2 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/tiny%20ship.png) | Tiny ship | Moves in diagonal | 150 p | 2 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/blue%20ship.png) | Blue ship | Moves in circles | 200 p | 3 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/green%20ball%20ship.png) | Green Ball | Starts static and moves in semicircle | 100 p | 2 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/rombo%20ship.png) | Diamond Ship | Static, launches a couple of shots in diagonal | 150 p | 3 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/yellow%20cannon.png) | Yellow cannon | Static, shots to the player's position | 200 p | 2 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/steel%20ship.png) | Steel ship | Moves back and opens his wings, hard to defeat | 400 p | 6 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/rock%20ship.png) | Rock ship | Miniboss, starts on the left edge of the screen and goes to right | 20 000 p | 20 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/tubes.png)| Tubes | Static | 100 p | 6 | 5 |
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/green%20shiip.png) | Green ship | | 200 p | 2 | 5 | 
+![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/boss5.png) | Boss 5 | | 40 000 p | 110 | 5 | Shuriken | It's as deathly as a ninja shuriken| 50 p | 1 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Cool%20ship.png)| Cool ship| Good looking green and orange ship, it's fast and shoots long lasers | 100 p | 2 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Yellow%20cool%20ship.png)| Yellow cool ship| Good looking yellow and white ship, it's fast but weak | 200 p | 1 | - | 5,6 |
 | ![](https://github.com/include-studio/Andro-Dunos-main/blob/master/P1/Wiki%20images/Enemies/stage%205/Real%20big%20green%20ship.png)| Real big green ship| This ship is very large but the real damage is in the small ships that accompany it | 2000 p | 50 | - | 5,6 |
