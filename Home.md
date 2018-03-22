@@ -16,6 +16,8 @@ The spaceship have four different types of weapon. Also it has a different ultim
 
 ## Members
 
+![Members](https://github.com/include-studio/Andro-Dunos-main/blob/master/docs/include%20studio%20members.jpeg)
+
 * Lluís Moreu ([youis11](https://github.com/youis11)) : Management
 * Marc Gálvez ([optus23](https://github.com/optus23)) : Code
 * Marc Navas ([Shocrates](https://github.com/Shocrates)) : Art
